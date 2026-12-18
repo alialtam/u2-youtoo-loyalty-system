@@ -101,6 +101,5 @@ I led the project from start to finish:
 
 The code is private, but I'm glad to discuss the project, share code samples or give a live demo.
 
-- **Name:** _Your Name_
-- **Email:** _your.email@example.com_
-- **LinkedIn:** _linkedin.com/in/your-profile_
+- **Name:** Ali Naif Al-Tam
+- **Email:** ali.naif04@gmail.com
